@@ -1,13 +1,15 @@
 # SegVerde
 
-**3º lugar no Desafio AgroStartup 2025** · [Abrir a demonstração](https://tavaresgmg.github.io/segverde/) · [Ver a premiação](https://gtechgo.com/sobre/#momentos)
+Protótipo em React para acompanhar a origem de um lote agrícola. A equipe conquistou o **3º lugar no Desafio AgroStartup 2025**.
 
-De qual área veio este lote e o que aconteceu com ele até a colheita? O SegVerde é um protótipo em React que reúne o histórico do lote, as atividades de campo e os relatórios da propriedade.
+[Abrir a demonstração](https://tavaresgmg.github.io/segverde/) · [Ver a premiação](https://gtechgo.com/sobre/#momentos) · [Execução local](#execução-local)
+
+[![Telas da fazenda, da lista de lotes e do histórico de um lote de tomate](docs/images/overview.webp)](https://tavaresgmg.github.io/segverde/)
 
 ## Experimente no celular
 
 1. Abra a [fazenda de demonstração](https://tavaresgmg.github.io/segverde/) e confira os lotes ativos.
-2. Em **Lotes**, escolha uma cultura e abra os detalhes para acompanhar as atividades em ordem cronológica.
+2. Em **Lotes**, abra **Tomate Santa Clara** para acompanhar as atividades em ordem cronológica.
 3. Volte ao início e abra **Novo Lote** para explorar o cadastro. O caderno de campo reúne os registros de manejo.
 
 O protótipo usa [dados de exemplo](src/data/mockData.js). Os indicadores, as respostas do assistente e os registros de blockchain são simulações. O aplicativo não certifica a origem ou a conformidade de produtos reais.
