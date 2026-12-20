@@ -98,7 +98,7 @@ Criar uma experiência **indistinguível de um app nativo** quando acessado via 
 ## 🔗 **Acesso para Testes**
 
 **URL de Desenvolvimento**: `http://localhost:3000/segverde`
-**URL de Produção**: `https://guilhermetavares.github.io/segverde` (após deploy)
+**URL de Produção**: `https://tavaresgmg.github.io/segverde/`
 
 ### **Instruções para Plateia**
 1. Acesse a URL no navegador mobile
